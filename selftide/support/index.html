@@ -15,7 +15,7 @@ h3{margin-top:1.8rem;font-size:1.05rem}
 hr{border:0;border-top:1px solid var(--rule);margin:2.2rem 0}
 code{background:var(--code);padding:.1em .35em;border-radius:3px;font-size:.9em}
 a{color:var(--link)}
-ul{padding-left:1.4rem} li{margin:.4rem 0}
+ul,ol{padding-left:1.4rem} li{margin:.4rem 0}
 blockquote{margin:1.5rem 0;padding:.9rem 1.1rem;border-left:3px solid var(--link);
 background:var(--code);border-radius:0 6px 6px 0}
 blockquote > :first-child{margin-top:0} blockquote > :last-child{margin-bottom:0}
@@ -44,7 +44,7 @@ font-size:.9rem;color:var(--mute)}
 <p><strong>Settings → Your data → Restore</strong>, and pick a file you exported. Your history is added to whatever is already there and nothing is deleted, so restoring twice does not duplicate anything. Your settings are replaced by the ones in the file.</p>
 <h3>I connected Apple Health but my weight isn&#x27;t appearing</h3>
 <p>This one is a genuine iOS limitation rather than a bug, and it catches everybody.</p>
-<p>**iOS never tells an app whether permission to <em>read</em> was granted.** Selftide asks, and from then on either data arrives or it doesn&#x27;t — the app cannot tell the difference between &quot;you said no&quot; and &quot;there is nothing there&quot;.</p>
+<p><strong>iOS never tells an app whether permission to <em>read</em> was granted.</strong> Selftide asks, and from then on either data arrives or it doesn&#x27;t — the app cannot tell the difference between &quot;you said no&quot; and &quot;there is nothing there&quot;.</p>
 <p>Check the read toggles yourself: <strong>Health app → your profile → Apps and Services → Selftide → Data Access &amp; Devices</strong>. Make sure the categories you want are switched on for reading.</p>
 <p>It is also why the Settings screen says &quot;Requested&quot; rather than &quot;Connected&quot; for sleep and workouts — saying &quot;Connected&quot; would be claiming something we cannot actually know.</p>
 <h3>Sleep and workouts are connected, but nothing shows them</h3>
@@ -54,7 +54,11 @@ font-size:.9rem;color:var(--mute)}
 <p>Turn on <strong>Settings → Notifications → Keep lock screen timer alive</strong> and the last reminder invites you to open the app, which starts a fresh one.</p>
 <h3>My reminders aren&#x27;t arriving</h3>
 <p>Three things to check, in order:</p>
-<p>1. <strong>iOS Settings → Selftide → Notifications</strong> — allow them. 2. <strong>Selftide → Settings → Notifications</strong> — the specific reminder is on. 3. <strong>Quiet hours</strong>, in the same section. Alerts that mark a moment, like reaching your goal, are skipped inside that window rather than arriving late.</p>
+<ol>
+<li><strong>iOS Settings → Selftide → Notifications</strong> — allow them.</li>
+<li><strong>Selftide → Settings → Notifications</strong> — the specific reminder is on.</li>
+<li><strong>Quiet hours</strong>, in the same section. Alerts that mark a moment, like reaching your goal, are skipped inside that window rather than arriving late.</li>
+</ol>
 <p>A scheduled-fast reminder also needs the schedule itself switched on, with at least one day selected.</p>
 <h3>Does Selftide start and end my fasts for me?</h3>
 <p>No, and it will not. A schedule reminds you and can count down to the next fast on the lock screen, but every fast starts and ends because you said so. A fast the app invented would corrupt every streak and statistic derived from it.</p>
@@ -67,27 +71,16 @@ font-size:.9rem;color:var(--mute)}
 <hr>
 <h2>What we can&#x27;t help with</h2>
 <ul>
-<li><strong>Recovering data from a deleted app.</strong> There is no copy. This is the cost</li>
+<li><strong>Recovering data from a deleted app.</strong> There is no copy. This is the cost of the app not collecting anything, and we would rather be straight about it than pretend otherwise.</li>
+<li><strong>Medical advice of any kind.</strong> Selftide is an educational tracking tool, not a medical device, and we are not clinicians. Whether fasting is safe for you is a question for a qualified healthcare professional.</li>
+<li><strong>Anything urgent about your health.</strong> Selftide is not monitored and nobody sees what you record in it. <strong>In an emergency, call your local emergency number.</strong></li>
 </ul>
-<p>of the app not collecting anything, and we would rather be straight about it than pretend otherwise.</p>
-<ul>
-<li><strong>Medical advice of any kind.</strong> Selftide is an educational tracking tool, not</li>
-</ul>
-<p>a medical device, and we are not clinicians. Whether fasting is safe for you is a question for a qualified healthcare professional.</p>
-<ul>
-<li><strong>Anything urgent about your health.</strong> Selftide is not monitored and nobody</li>
-</ul>
-<p>sees what you record in it. <strong>In an emergency, call your local emergency number.</strong></p>
 <hr>
 <h2>Also worth reading</h2>
 <ul>
-<li><strong><a href="../../selftide/privacy/">Privacy Policy</a></strong> — what the app stores, what it never</li>
+<li><strong><a href="../../selftide/privacy/">Privacy Policy</a></strong> — what the app stores, what it never collects, and how to get it all out</li>
+<li><strong><a href="../../selftide/terms/">Terms of Use</a></strong> — the health sections are the ones that matter</li>
 </ul>
-<p>collects, and how to get it all out</p>
-<ul>
-<li><strong><a href="../../selftide/terms/">Terms of Use</a></strong> — the health sections are the ones that</li>
-</ul>
-<p>matter</p>
 <p><strong>NV Squared LLC</strong> admin@nvsquared.com</p>
 <footer><p>Selftide is an app by <strong>NV&nbsp;Squared&nbsp;LLC</strong>.
 See also the <a href="../../selftide/privacy/">Selftide Privacy Policy</a> and <a href="../../selftide/terms/">Selftide Terms of Use</a>.</p></footer>
